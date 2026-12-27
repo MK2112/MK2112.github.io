@@ -26,6 +26,12 @@ Disallow: /
 
 User-agent: Twitterbot
 User-agent: LinkedInBot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: Slack-ImgProxy
+User-agent: Discordbot
+User-agent: BlueskyPreviewBot
+User-agent: Cardyb
 Allow: /blog/
 Allow: /img/og/
 Disallow: /
